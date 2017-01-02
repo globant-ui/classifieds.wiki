@@ -1,11 +1,15 @@
 # Classifieds Service API
 
 ### **Listing API**
-    1. [Get Listing By Id](http://in-it0289/ListingAPI/api/Listings/GetListingById?id=5864ba32cdc5c213e406b786)
-    2. Get Listing By Category
-    3. Get Listing By Sub Category
-    4. Get Top Listing (Default 10 listings)
-    5. Get Top 5 records
-    6. Post Listing (Add)
-    7. Update Listing
-    8. Delete Listing
+* [Get Listing By Id](http://in-it0289/ListingAPI/api/Listings/GetListingById?id=5864ba32cdc5c213e406b786)
+* [Get Listing By Category](http://in-it0289/ListingAPI/api/Listings/GetListingsByCategory?Category=Automobile)
+* [Get Listing By Sub Category](http://in-it0289/ListingAPI/api/Listings/GetListingsBySubCategory?subCategory=Car)
+* [Get Top Listing (Default 10 listings)](http://in-it0289/ListingAPI/api/Listings/GetTopListings)
+* [Get Top 5 records](http://in-it0289/ListingAPI/api/listings/gettoplistings?noOfRecords=5)
+* Post Listing (Add)
+* Update Listing
+* Delete Listing
+
+### **Search API**
+* [Full Text Search (Automobile)](http://in-it0289/SearchAPI/api/Search/GetFullTextSearch?searchText=Automobile)
+
