@@ -1,27 +1,27 @@
-# **Classifieds Master Data for Category and Sub Category**
+# **Classifieds Master Data for Categories and Sub Categories**
 ***
 
-* Housing
+* **Housing**
     * Bunglow
     * Apartment
     * Studio / Duplex
     * Single Room
     * Shared Room
 
-* Automotive
+* **Automotive**
     * Car
     * Motor Cycle
     * Scooter
     * Bicycle
     * Accessories
 
-* Furniture
+* **Furniture**
     * Beds and Sofas
     * Tables and Chairs
     * Wardrobes and Storage
     * Home Decor and Garden
 
-* Electronics
+* **Electronics**
     * Mobiles
     * Laptops and Desktops
     * Kitchen Appliances
@@ -29,7 +29,7 @@
     * Accessories
     * Other
 
-* Other
+* **Other**
     * Books and stationery
     * Sports equipment
     * Musical Instruments
