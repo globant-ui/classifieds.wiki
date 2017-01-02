@@ -15,4 +15,4 @@
 
 **Swagger**
 
-* [Online API Documentation](https://github.com/globant-ui/classifieds/wiki/Swagger)
+* [Online API Documentation]
