@@ -1,5 +1,5 @@
 ** wiki **
-[Home]
+[Home](https://github.com/globant-ui/classifieds/wiki)
 
 ** Classifieds Master Data **
 [Categories and Sub Categories]
