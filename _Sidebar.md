@@ -1,17 +1,13 @@
 **Wiki**
-***
-
 
 * [Home](https://github.com/globant-ui/classifieds/wiki)
 
-**Classifieds Master Data**
-***
 
+**Classifieds Master Data**
 
 * [Categories and Sub Categories](https://github.com/globant-ui/classifieds/wiki/Categories-and-Sub-Categories)
 
-**Service API**
-***
 
+**Service API**
 
 * [API](https://github.com/globant-ui/classifieds/wiki/Service-API)
