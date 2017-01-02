@@ -11,3 +11,8 @@
 **Service API**
 
 * [API](https://github.com/globant-ui/classifieds/wiki/Service-API)
+
+
+**Swagger**
+
+* [Online API Documentation](https://github.com/globant-ui/classifieds/wiki/Swagger)
