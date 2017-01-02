@@ -13,6 +13,6 @@
 * [API](https://github.com/globant-ui/classifieds/wiki/Service-API)
 
 
-**Online API Documentation**
+**Swagger**
 
-* Swagger
+* [Online API Documentation](https://github.com/globant-ui/classifieds/wiki/Online-API-Documentation)
