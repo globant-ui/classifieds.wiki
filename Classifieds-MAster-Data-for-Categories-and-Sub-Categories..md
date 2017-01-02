@@ -29,10 +29,9 @@
     * Accessories
     * Other
 
-* Electronics
-    * Mobiles
-    * Laptops and Desktops
-    * Kitchen Appliances
-    * Home Application
-    * Accessories
-    * Other
+* Other
+    * Books and stationery
+    * Sports equipment
+    * Musical Instruments
+    * Apparel and Accessories
+    * Games and Entertainment
