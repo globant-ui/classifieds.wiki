@@ -13,6 +13,5 @@
 ### **Search API**
 * [Full Text Search (Automobile)](http://in-it0289/SearchAPI/api/Search/GetFullTextSearch?searchText=Automobile)
 
-### **Swagger**
-* [Listing API](http://in-it0289/ListingAPI/swagger/ui/index#/)
-* [Search API](http://in-it0289/SearchAPI/swagger/ui/index#/)
+### **Master Data API**
+
