@@ -11,7 +11,7 @@
 * Delete Listing
 
 ### **Search API**
-* [Full Text Search (Automobile)](http://in-it0289/SearchAPI/api/Search/GetFullTextSearch?searchText=Automobile)
+* [Full Text Search](http://in-it0289/SearchAPI/api/Search/GetFullTextSearch?searchText=Automobile) - Text = "Automobile"
 
 ### **Master Data API**
 
