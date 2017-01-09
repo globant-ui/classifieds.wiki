@@ -15,4 +15,5 @@
 
 ### **Master Data API**
 * [Category Suggestion](http://in-it0289/MasterDataAPI/api/category/GetCategorySuggetion?categoryText=Hou)
+* [Categories and SubCategories](http://in-it0289/MasterDataAPI/api/category/GetAllCategory)
 
