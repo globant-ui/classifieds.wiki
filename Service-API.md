@@ -14,4 +14,5 @@
 * [Full Text Search](http://in-it0289/SearchAPI/api/Search/GetFullTextSearch?searchText=Automobile) - Text = "Automobile"
 
 ### **Master Data API**
+* [Category Suggestion](http://in-it0289/MasterDataAPI/api/category/GetCategorySuggetion?categoryText=Hou)
 
