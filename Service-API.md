@@ -11,10 +11,10 @@
 * Delete Listing
 
 ### **Search API**
-* [Full Text Search](http://in-it0289/SearchAPI/api/Search/GetFullTextSearch?searchText=Automobile) - Text = "Automobile"
+* [Full Text Search](http://in-it0289/SearchAPI/api/Search/GetFullTextSearch?searchText=Automobile)  Text = "Automobile"
 
 ### **Master Data API**
-* [Category Suggestion](http://in-it0289/MasterDataAPI/api/category/GetCategorySuggetion?categoryText=Hou)  - Text = "Hou"
+* [Category Suggestion](http://in-it0289/MasterDataAPI/api/category/GetCategorySuggetion?categoryText=Hou)   Text = "Hou"
 
 * [Categories and SubCategories](http://in-it0289/MasterDataAPI/api/category/GetAllCategory)
 
