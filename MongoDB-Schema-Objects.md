@@ -13,8 +13,10 @@
 * Collection Name: Category
 
 **Listing Comments API**
-* Database Name: Classifieds
-* Collection Name: Listing
+* Database Name: ListingComment
+* Collection Name: Listingcomment
+
+
 
 **Logging**
 * Database Name: : Logging
