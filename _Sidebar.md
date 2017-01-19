@@ -16,3 +16,8 @@
 **Swagger**
 
 * [Online API Documentation](https://github.com/globant-ui/classifieds/wiki/Online-API-Documentation)
+
+
+**MongoDB Schema Objects**
+
+* [MongoDB Schema Objects](https://github.com/globant-ui/classifieds/wiki/MongoDB-Schema-Objects)
