@@ -21,3 +21,7 @@
 **MongoDB Schema Objects**
 
 * [MongoDB Schema Objects](https://github.com/globant-ui/classifieds/wiki/MongoDB-Schema-Objects)
+
+**Headers, Body, JSON (Data) required to access API**
+
+* [Details](https://github.com/globant-ui/classifieds/wiki/Header,-Body-and-Data)
