@@ -17,7 +17,3 @@
 * [Category Suggestion](http://in-it0289/MasterDataAPI/api/category/GetCategorySuggetion?categoryText=Hou)   Text = "Hou"
 
 * [Categories and SubCategories](http://in-it0289/MasterDataAPI/api/category/GetAllCategory)
-
-### **Header Required To access API after Google sign(Test data)**
-* AccessToken: 06a96321055948989a96876a7dad9317
-* UserEmail: santosh.kale@globant.com
