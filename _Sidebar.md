@@ -2,6 +2,9 @@
 
 * [Home](https://github.com/globant-ui/classifieds/wiki)
 
+**IMP Info**
+
+* [Info](https://github.com/globant-ui/classifieds/IMP-Info)
 
 **Classifieds Master Data**
 
